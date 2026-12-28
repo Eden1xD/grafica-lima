@@ -207,7 +207,7 @@ export default async function HomePage() {
       {team.length > 0 ? (
         <section className="border-y border-line bg-surface">
           <div className="mx-auto max-w-6xl px-4 py-14">
-            <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">Quem ensina</h2>
+            <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">Professores</h2>
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {team.map((t) => (
                 <Card key={t.name} className="p-5">
